@@ -1,2 +1,4 @@
+*.sha256
+latest.json
 safedriver.apk
 sha.txt
